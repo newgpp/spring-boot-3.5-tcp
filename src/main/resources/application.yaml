@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demo
+  profiles:
+    active: template
+
+netty:
+  port: 9530
+
+server:
+  port: 9500
