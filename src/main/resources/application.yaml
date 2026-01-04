@@ -1,11 +1,11 @@
 spring:
   application:
-    name: demo
+    name: tcp
   profiles:
-    active: template
+    active: dev
 
 netty:
-  port: 9530
+  port: 10062
 
 server:
-  port: 9500
+  port: 10061
